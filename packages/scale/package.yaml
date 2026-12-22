@@ -11,7 +11,7 @@ copyright:           "(c) Aleksandr Krupenkin 2016-2026"
 category:            Network
 
 dependencies:
-- base                 >=4.11 && <4.21
+- base                 >=4.11 && <4.23
 - text                 >=1.2  && <2.2
 - cereal               >=0.5  && <0.6
 - bitvec               >=1.0  && <1.2
@@ -20,7 +20,7 @@ dependencies:
 - bytestring           >=0.10 && <0.13
 - generics-sop         >=0.3  && <0.6
 - data-default         >=0.7  && <0.9
-- template-haskell     >=2.11 && <2.23
+- template-haskell     >=2.11 && <2.25
 
 ghc-options:
 - -funbox-strict-fields
