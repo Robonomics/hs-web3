@@ -4,7 +4,7 @@ Web3 API for Haskell
 This library implements Haskell API client for popular Web3 platforms.
 
 [![Documentation Status](https://readthedocs.org/projects/hs-web3/badge/?version=latest)](https://hs-web3.readthedocs.io/en/latest/?badge=latest)
-[![CI](https://github.com/airalab/hs-web3/workflows/CI/badge.svg)](https://github.com/airalab/hs-web3/actions)
+[![CI](https://github.com/Robonomics/hs-web3/workflows/CI/badge.svg)](https://github.com/Robonomics/hs-web3/actions)
 [![Hackage](https://img.shields.io/hackage/v/web3.svg)](http://hackage.haskell.org/package/web3)
 [![Stackage](http://stackage.org/package/web3/badge/lts-24)](http://stackage.org/lts-24/package/web3)
 [![Code Triagers](https://www.codetriage.com/airalab/hs-web3/badges/users.svg)](https://www.codetriage.com/airalab/hs-web3)
@@ -81,4 +81,4 @@ Read more in the [documentation on ReadTheDocs](https://hs-web3.readthedocs.io).
 License
 -------
 
-* Licensed under [Apache 2.0](https://github.com/airalab/hs-web3/blob/master/LICENSE)
+* Licensed under [Apache 2.0](https://github.com/Robonomics/hs-web3/blob/master/LICENSE)
